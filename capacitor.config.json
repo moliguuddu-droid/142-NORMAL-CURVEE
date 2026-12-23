@@ -1,0 +1,8 @@
+{
+  "appId": "com.normal.curve142",
+  "appName": "142 NORMAL CURVE",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
